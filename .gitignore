@@ -1,0 +1,4 @@
+build/
+*.zip
+inkreel/.godot/
+
